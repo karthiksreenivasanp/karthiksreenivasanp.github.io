@@ -84,6 +84,7 @@
     .finder-row .links { grid-column: 2 / -1; display: flex; gap: 18px; font-size: 13px; margin-top: -6px; }
     .finder-row .links a { color: var(--accent); text-decoration: none; font-weight: 700; }
     .finder-row .links a:hover { text-decoration: underline; }
+    .finder-row .links:has(.dev-status) { flex-wrap: wrap; }
     .dev-status { display: inline-flex; gap: 7px; align-items: center; color: var(--muted); }
     .dev-status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #e7a329; }
     .activity { margin-top: 24px; }
@@ -250,10 +251,10 @@
           <div class="finder-head"><span>Name</span><span>What it does</span><span>Built with</span></div>
 
           <div class="finder-row" id="kstudio">
-            <a class="name" href="https://github.com/karthiksreenivasanp/kstudio" target="_blank" rel="noopener"><img src="assets/kstudio.svg" width="24" height="24" alt="">kstudio</a>
+            <a class="name" href="https://www.karthiksreenivasanp.social/kstudio/" target="_blank" rel="noopener"><img src="assets/kstudio.svg" width="24" height="24" alt="">kstudio</a>
             <span class="desc">A Mac assistant for chatting with local AI, reviewing code and controlling apps by voice.</span>
             <span class="chips"><span class="chip">Swift</span><span class="chip">Python</span><span class="chip">Ollama</span></span>
-            <span class="links"><a href="https://github.com/karthiksreenivasanp/kstudio" target="_blank" rel="noopener">Code</a><span class="dev-status">In development</span></span>
+            <span class="links"><a href="https://www.karthiksreenivasanp.social/kstudio/">Website</a><a href="https://github.com/karthiksreenivasanp/kstudio" target="_blank" rel="noopener">Code</a><span class="dev-status">In development</span></span>
           </div>
 
           <div class="finder-row">
@@ -373,7 +374,7 @@
   <script src="vendor/dompurify/purify.min.js"></script>
   <script src="assets/js/mac.js?v=11"></script>
   <script src="assets/js/blog.js?v=11"></script>
-  <script src="assets/js/terminal.js?v=14"></script>
+  <script src="assets/js/terminal.js?v=15"></script>
   <script>
     // Typing tagline
     (function () {
