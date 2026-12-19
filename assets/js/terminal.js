@@ -19,6 +19,7 @@
     paper: 'https://ieeexplore.ieee.org/search/searchresult.jsp?queryText=Geofenced%20Voice%20Biometric%20Attendance'
   };
   const PROJECTS = [
+    { id: 'kstudio', name: 'kstudio', desc: 'Mac assistant for local AI chat, code review and voice control. In development.', url: 'https://github.com/karthiksreenivasanp/kstudio' },
     { id: 'eazybee', name: 'EazyBee', desc: 'Pixel-art Class 6 Science game with a bee teacher that answers doubts by voice.', url: 'https://study.karthiksreenivasanp.social/' },
     { id: 'evide', name: 'Evide', desc: 'Call sheet app for Malayalam film shoots: speak or paste the scene list and AI sorts it.', url: 'https://www.karthiksreenivasanp.social/evide/' },
     { id: 'robo-duck-image', name: 'RoboDuck', desc: 'Android app that sends photos between phones as R2-D2 style chirps, decoded live.', url: 'https://github.com/karthiksreenivasanp/robo-duck-image' },
