@@ -123,12 +123,12 @@
       .ed-win { height: calc(100vh - 40px - 60px); height: calc(100dvh - 40px - 60px - env(safe-area-inset-bottom, 0px)); min-height: 0; }
       .doc { padding-top: 12px; }
     }
-  </style>
+/* Academic editor layout */ html[data-theme] { --text:#30383c; --muted:#4c5960; --faint:#667277; --accent:#a6384a; --accent-ink:#fff; --divider:#e3e7e9; --field-bg:#f7f8f8; --win-border:#d5dce0; --win-solid:#fff; --row-hover:#f4f6f6; } body { margin:0; background:#fff !important; color:#30383c !important; font-family:Raleway,sans-serif !important; } .wallpaper,.menubar,.dock { display:none !important; } .editor-nav { border-bottom:1px solid #e3e7e9; padding:18px 24px; display:flex; flex-wrap:wrap; gap:28px; align-items:center; font-size:14px; } .editor-nav a { color:#30383c; text-decoration:none; } .editor-nav a:hover { color:#a6384a; } .editor-nav .brand { font-weight:700; } .desk { max-width:1100px !important; padding:28px 24px 60px !important; margin:0 auto !important; } .ed-win { position:static !important; height:calc(100vh - 130px) !important; min-height:0 !important; background:#fff !important; border:0 !important; box-shadow:none !important; backdrop-filter:none !important; } .ed-win > .win-bar { display:none !important; } .signin { width:min(600px,100%); padding:12px 0 40px; } .signin p,.signin li { color:#4c5960; line-height:1.6; } .signin a { color:#a6384a; } .btn.primary { background:#a6384a !important; color:#fff !important; border:0 !important; }   </style>
 </head>
 <body>
   <header class="menubar" data-brand="index.html#top" data-links="Home|index.html,Blog|blog.html"></header>
 
-  <main class="desk" data-win-host>
+  <nav class="editor-nav" aria-label="Primary"><a class="brand" href="index.html#top">Karthik Sreenivasan P</a><a href="index.html">Home</a><a href="blog.html">Blog</a><span>Editor</span></nav><main class="desk" data-win-host>
     <div class="win glass ed-win" data-win="editor" data-main data-title="Editor" data-icon="editor">
       <div class="win-bar"><span class="win-title" id="win-title">Editor</span></div>
       <div class="win-body">
